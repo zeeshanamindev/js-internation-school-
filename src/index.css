@@ -1,0 +1,112 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+    color: #0f172a;
+    background-color: #ffffff;
+  }
+
+  body {
+    margin: 0;
+    padding: 0;
+    min-width: 320px;
+    min-height: 100vh;
+    background-color: #ffffff;
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  *,
+  *::before,
+  *::after {
+    box-sizing: border-box;
+  }
+
+  button,
+  input,
+  textarea,
+  select {
+    font: inherit;
+  }
+}
+
+@layer components {
+  .font-editorial {
+    font-family: "Cormorant Garamond", Georgia, serif;
+  }
+
+  .section-eyebrow {
+    @apply inline-flex items-center gap-2 rounded-full border border-emerald-900/15 bg-white/90 px-4 py-1.5 text-[11px] font-extrabold tracking-[0.2em] text-emerald-800 uppercase shadow-sm backdrop-blur-sm;
+  }
+
+  .section-eyebrow-dark {
+    @apply inline-flex items-center gap-2 rounded-full border border-amber-300/30 bg-white/10 px-4 py-1.5 text-[11px] font-extrabold tracking-[0.2em] text-amber-300 uppercase backdrop-blur-sm;
+  }
+
+  .gold-rule {
+    @apply flex items-center gap-2;
+  }
+
+  .gold-rule-bar {
+    @apply h-1 w-14 rounded-full bg-gradient-to-r from-amber-400 via-yellow-400 to-amber-500;
+  }
+
+  .gold-rule-dot {
+    @apply h-1.5 w-1.5 rounded-full bg-emerald-800;
+  }
+
+  .btn-gold {
+    @apply inline-flex items-center justify-center gap-2.5 rounded-full bg-gradient-to-r from-amber-400 via-yellow-400 to-amber-500 px-7 py-3.5 text-sm font-extrabold text-emerald-950 shadow-gold-glow transition-all duration-300 hover:-translate-y-0.5 hover:brightness-105 active:translate-y-0;
+  }
+
+  .btn-emerald {
+    @apply inline-flex items-center justify-center gap-2.5 rounded-full bg-gradient-to-r from-emerald-900 to-emerald-800 px-7 py-3.5 text-sm font-bold text-white shadow-emerald transition-all duration-300 hover:-translate-y-0.5 hover:from-emerald-950 hover:to-emerald-900;
+  }
+
+  .btn-outline-emerald {
+    @apply inline-flex items-center justify-center gap-2.5 rounded-full border border-emerald-900/20 bg-white px-7 py-3.5 text-sm font-bold text-emerald-900 shadow-sm transition-all duration-300 hover:-translate-y-0.5 hover:border-emerald-800 hover:bg-emerald-900 hover:text-white;
+  }
+
+  .footer-heading {
+    @apply relative mb-6 pb-3 text-lg font-bold text-gold;
+  }
+
+  .footer-heading::after {
+    content: "";
+    @apply absolute bottom-0 left-0 h-[3px] w-[45px] bg-gold;
+  }
+
+  .footer-link {
+    @apply inline-block text-sm text-emerald-100/75 transition hover:translate-x-1 hover:text-gold;
+  }
+}
+
+.bg-architectural-grid {
+  background-image:
+    linear-gradient(to right, rgba(6, 78, 59, 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(6, 78, 59, 0.045) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+.bg-architectural-grid-dark {
+  background-image:
+    linear-gradient(to right, rgba(253, 230, 138, 0.055) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(253, 230, 138, 0.055) 1px, transparent 1px);
+  background-size: 56px 56px;
+}
+
+/* Smooth scroll-reveal utility */
+.reveal-hidden {
+  opacity: 0;
+  transform: translateY(22px);
+}
+
+.reveal-visible {
+  opacity: 1;
+  transform: translateY(0);
+}

@@ -1,0 +1,595 @@
+/* =========================================================
+   J.S. INTERNATIONAL SCHOOL - WELCOME PAGE CUSTOM CSS
+   ========================================================= */
+
+.welcome-page {
+  overflow-x: clip;
+  background-color: #fdf7f2;
+  color: #0f172a;
+}
+
+/* =========================================================
+   COMPACT / SHORT BREADCRUMB BANNER
+   ========================================================= */
+.breadcrumb-banner {
+  position: relative;
+  min-height: 170px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+}
+
+.breadcrumb-banner__bg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.breadcrumb-banner__overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    90deg,
+    rgba(2, 44, 34, 0.92) 0%,
+    rgba(6, 78, 59, 0.84) 55%,
+    rgba(2, 44, 34, 0.68) 100%
+  );
+}
+
+.breadcrumb-banner__inner {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 28px 24px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.breadcrumb-banner__heading-group {
+  max-width: 680px;
+}
+
+.breadcrumb-banner__eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: #fde047;
+  margin-bottom: 6px;
+}
+
+.breadcrumb-banner__title {
+  margin: 0;
+  font-size: 28px;
+  line-height: 1.2;
+  font-weight: 800;
+  color: #ffffff;
+}
+
+.breadcrumb-banner__title span {
+  color: #facc15;
+}
+
+.breadcrumb-banner__subtitle {
+  margin: 6px 0 0;
+  font-size: 14px;
+  line-height: 1.5;
+  color: rgba(236, 253, 245, 0.88);
+}
+
+/* Breadcrumb Trail Pill */
+.breadcrumb-trail {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 16px;
+  border-radius: 9999px;
+  background: rgba(255, 255, 255, 0.12);
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  backdrop-filter: blur(8px);
+  font-size: 13px;
+  font-weight: 600;
+  color: #ffffff;
+}
+
+.breadcrumb-trail__link {
+  color: #fde047;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.breadcrumb-trail__link:hover {
+  color: #ffffff;
+  text-decoration: underline;
+}
+
+.breadcrumb-trail__sep {
+  color: rgba(255, 255, 255, 0.55);
+  font-size: 12px;
+}
+
+.breadcrumb-trail__current {
+  color: #ffffff;
+  font-weight: 700;
+}
+
+/* =========================================================
+   SHARED SECTION STYLING & DECORATIVE BLOBS
+   ========================================================= */
+.welcome-section {
+  position: relative;
+  padding: 68px 0;
+  border-top: 1px solid rgba(146, 64, 14, 0.1);
+}
+
+.welcome-section--cream {
+  background-color: #fdf7f2;
+}
+
+.welcome-section--warm {
+  background-color: #eaeaea;
+}
+
+.welcome-container {
+  position: relative;
+  z-index: 2;
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.soft-blobs {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.soft-blob {
+  position: absolute;
+  border-radius: 9999px;
+  filter: blur(4px);
+}
+
+.soft-blob--sky {
+  top: -64px;
+  right: -64px;
+  width: 256px;
+  height: 256px;
+  background: rgba(186, 230, 253, 0.45);
+}
+
+.soft-blob--amber {
+  bottom: -80px;
+  left: -64px;
+  width: 288px;
+  height: 288px;
+  background: rgba(253, 230, 138, 0.5);
+}
+
+.soft-rings {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 384px;
+  height: 256px;
+  transform: translate(-50%, -50%);
+  color: rgba(6, 78, 59, 0.04);
+}
+
+/* Typography & Headers */
+.section-header {
+  max-width: 720px;
+  margin: 0 auto 48px;
+  text-align: center;
+}
+
+.section-tag {
+  display: block;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: rgba(146, 64, 14, 0.85);
+}
+
+.section-title {
+  margin: 10px 0 0;
+  font-size: 32px;
+  line-height: 1.2;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  color: #0f172a;
+}
+
+.section-title span {
+  color: #065f46;
+}
+
+.section-subtitle {
+  margin: 12px auto 0;
+  max-width: 600px;
+  font-size: 15px;
+  line-height: 1.7;
+  color: #475569;
+}
+
+/* =========================================================
+   SECTION 1: WARM WELCOME
+   ========================================================= */
+.welcome-grid-2 {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 44px;
+  align-items: center;
+}
+
+.welcome-copy p {
+  margin: 0;
+  font-size: 16px;
+  line-height: 1.85;
+  color: #334155;
+}
+
+.welcome-copy p + p {
+  margin-top: 16px;
+  color: #475569;
+}
+
+.welcome-actions {
+  margin-top: 28px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 20px;
+}
+
+.pill-outline-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 24px;
+  border-radius: 9999px;
+  border: 1px solid rgba(180, 83, 9, 0.35);
+  background-color: #ffffff;
+  color: #064e3b;
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: none;
+  box-shadow: 0 2px 6px rgba(15, 23, 42, 0.05);
+  transition: all 0.25s ease;
+}
+
+.pill-outline-btn:hover {
+  background-color: #065f46;
+  border-color: #065f46;
+  color: #ffffff;
+}
+
+.phone-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  font-weight: 700;
+  color: #065f46;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.phone-link:hover {
+  color: #b45309;
+}
+
+.framed-media {
+  position: relative;
+}
+
+.framed-media__accent {
+  position: absolute;
+  right: -12px;
+  bottom: -12px;
+  width: 100%;
+  height: 100%;
+  border-radius: 24px;
+  background-color: rgba(250, 204, 21, 0.82);
+}
+
+.framed-media__img {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  height: 320px;
+  object-fit: cover;
+  border-radius: 24px;
+  box-shadow: 0 12px 28px rgba(15, 23, 42, 0.12);
+}
+
+.belief-badge {
+  position: absolute;
+  top: -16px;
+  left: -16px;
+  z-index: 3;
+  padding: 14px 20px;
+  border-radius: 16px;
+  background-color: #064e3b;
+  border: 1px solid rgba(253, 224, 71, 0.4);
+  color: #ffffff;
+  box-shadow: 0 10px 24px rgba(15, 23, 42, 0.16);
+}
+
+.belief-badge__label {
+  margin: 0;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #fde047;
+}
+
+.belief-badge__value {
+  margin: 2px 0 0;
+  font-size: 18px;
+  font-weight: 800;
+}
+
+/* =========================================================
+   SECTION 2: JOURNEY & FACILITIES CARDS
+   ========================================================= */
+.cards-grid-2 {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 32px;
+}
+
+.info-card {
+  padding: 28px;
+  border-radius: 24px;
+  border: 1px solid rgba(146, 64, 14, 0.12);
+  background-color: rgba(255, 255, 255, 0.92);
+  backdrop-filter: blur(4px);
+  box-shadow: 0 2px 10px rgba(15, 23, 42, 0.04);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.info-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 24px rgba(15, 23, 42, 0.08);
+}
+
+.info-card__top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.info-card__num {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 9999px;
+  background-color: #fef3c7;
+  color: #064e3b;
+  font-size: 14px;
+  font-weight: 800;
+}
+
+.info-card__meta {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: rgba(146, 64, 14, 0.78);
+}
+
+.info-card__title {
+  margin: 20px 0 0;
+  font-size: 24px;
+  font-weight: 800;
+  color: #064e3b;
+}
+
+.info-card__subtitle {
+  margin: 8px 0 0;
+  font-size: 16px;
+  font-weight: 600;
+  color: #1e293b;
+}
+
+.gold-divider {
+  width: 56px;
+  height: 4px;
+  margin: 16px 0;
+  border-radius: 9999px;
+  background-color: #facc15;
+}
+
+.info-card__text {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.75;
+  color: #475569;
+}
+
+/* =========================================================
+   SECTION 3: PHILOSOPHY
+   ========================================================= */
+.philosophy-img-box {
+  padding: 10px;
+  border-radius: 24px;
+  border: 1px solid rgba(146, 64, 14, 0.12);
+  background-color: #ffffff;
+  box-shadow: 0 4px 14px rgba(15, 23, 42, 0.05);
+}
+
+.philosophy-img-box img {
+  width: 100%;
+  height: 320px;
+  object-fit: cover;
+  border-radius: 16px;
+}
+
+.philosophy-card {
+  padding: 32px;
+  border-radius: 24px;
+  border: 1px solid rgba(146, 64, 14, 0.12);
+  background-color: rgba(255, 255, 255, 0.92);
+  box-shadow: 0 4px 14px rgba(15, 23, 42, 0.05);
+}
+
+.philosophy-card__title {
+  margin: 12px 0 0;
+  font-size: 30px;
+  line-height: 1.25;
+  font-weight: 800;
+  color: #0f172a;
+}
+
+.philosophy-card__title span {
+  color: #065f46;
+}
+
+.philosophy-card__text {
+  margin: 20px 0 0;
+  font-size: 16px;
+  line-height: 1.85;
+  color: #475569;
+}
+
+.philosophy-pillars {
+  margin-top: 24px;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: #065f46;
+}
+
+/* =========================================================
+   SECTION 4: FINAL CTA
+   ========================================================= */
+.welcome-cta {
+  max-width: 820px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.welcome-cta__title {
+  margin: 12px 0 0;
+  font-size: 32px;
+  line-height: 1.2;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  color: #0f172a;
+}
+
+.welcome-cta__title span {
+  color: #065f46;
+}
+
+.welcome-cta__text {
+  max-width: 640px;
+  margin: 16px auto 0;
+  font-size: 15px;
+  line-height: 1.75;
+  color: #475569;
+}
+
+.welcome-cta__actions {
+  margin-top: 28px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+.welcome-cta__or {
+  margin-top: 4px;
+  font-size: 12px;
+  font-weight: 500;
+  color: #64748b;
+}
+
+.welcome-cta__phone {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 16px;
+  font-weight: 800;
+  color: #065f46;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.welcome-cta__phone:hover {
+  color: #b45309;
+}
+
+/* =========================================================
+   RESPONSIVE BREAKPOINTS
+   ========================================================= */
+@media (min-width: 640px) {
+  .breadcrumb-banner__title {
+    font-size: 34px;
+  }
+
+  .framed-media__img,
+  .philosophy-img-box img {
+    height: 410px;
+  }
+
+  .info-card {
+    padding: 36px;
+  }
+}
+
+@media (min-width: 768px) {
+  .cards-grid-2 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1024px) {
+  .breadcrumb-banner {
+    min-height: 185px;
+  }
+
+  .breadcrumb-banner__inner {
+    padding: 32px 40px;
+  }
+
+  .welcome-container {
+    padding: 0 40px;
+  }
+
+  .welcome-section {
+    padding: 88px 0;
+  }
+
+  .welcome-grid-2 {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 48px;
+  }
+
+  .section-title,
+  .welcome-cta__title {
+    font-size: 42px;
+  }
+
+  .philosophy-card {
+    padding: 40px;
+  }
+}
