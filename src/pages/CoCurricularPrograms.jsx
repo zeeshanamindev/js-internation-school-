@@ -2,9 +2,9 @@ import { Link } from "react-router-dom";
 
 const coCurricularImages = {
   banner:
-    "public/images/students-img.png",
+    "images/students-img.png",
   parade:
-    "public/images/students-img.png",
+    "images/students-img.png",
   cultural:
     "https://jsinternationalschool.in/wp-content/uploads/2024/05/JS-International-School-27-2048x1363.webp",
   plantation:
