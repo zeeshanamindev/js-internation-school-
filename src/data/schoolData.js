@@ -17,7 +17,7 @@ export const SCHOOL_INFO = {
   emailPrimary: "info@jsinternationalschool.in",
   emailSecondary: "masumems786@gmail.com",
   hours: "Monday - Saturday: 8:00 AM - 3:00 PM",
-  logo: "https://jsinternationalschool.in/wp-content/uploads/2024/04/JS_INTERNATIONAL_Logo-removebg-preview.png",
+  logo: "images/js-logo.webp",
   principal: {
     name: "Neepa Quazi",
     qualification: "M.Com, B.Ed",
