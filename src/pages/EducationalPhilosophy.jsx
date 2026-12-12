@@ -10,7 +10,7 @@ import {
 } from "lucide-react";
 
 const philosophyImage =
-  "https://jsinternationalschool.in/wp-content/uploads/2024/05/Activity-curricular-3.jpeg";
+  "images/js_school1.JPG";
 
 const corePrinciples = [
   {

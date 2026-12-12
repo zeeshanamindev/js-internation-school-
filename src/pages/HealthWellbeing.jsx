@@ -1,9 +1,9 @@
 import React, { useEffect, useState } from "react";
 
 const HERO_BANNER_BG =
-  "https://jsinternationalschool.in/wp-content/uploads/2025/10/JS-International-school-39.jpeg";
+  "images/js_school16.JPG";
 
-const CLASSROOM_IMAGE_URL = "https://jsinternationalschool.in/wp-content/uploads/2025/10/JS-International-school-39.jpeg";
+const CLASSROOM_IMAGE_URL = "images/js_school16.JPG";
 
 export default function ParentInvolvementPage() {
   const [showScrollTop, setShowScrollTop] = useState(false);

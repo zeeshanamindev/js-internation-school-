@@ -6,11 +6,11 @@ const coCurricularImages = {
   parade:
     "images/students-img.png",
   cultural:
-    "https://jsinternationalschool.in/wp-content/uploads/2024/05/JS-International-School-27-2048x1363.webp",
+    "images/js_school14.JPG",
   plantation:
     "images/js_school4.JPG",
   astronomy:
-    "https://jsinternationalschool.in/wp-content/uploads/2024/04/DSC_7860-1024x1024.jpg",
+    "images/js_school6.JPG",
   gathering:
     "images/A7408050.JPG",
   ptDrill:

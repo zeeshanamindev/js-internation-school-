@@ -22,14 +22,14 @@ export const SCHOOL_INFO = {
     name: "Neepa Quazi",
     qualification: "M.Com, B.Ed",
     role: "Principal",
-    image: "https://jsinternationalschool.in/wp-content/uploads/2025/07/Neepa-Quazi.jpg",
+    image: "images/leadership-img.webp",
     quote:
       "True education goes far beyond exam scores—it prepares young minds for a meaningful life and bright future. Our goal is to shape thoughtful, resilient individuals ready to serve society with courage, balance, and dedication.",
   },
   secretary: {
     name: "Anisur Rahaman",
     role: "Secretary",
-    image: "https://jsinternationalschool.in/wp-content/uploads/2025/07/Secretary.jpeg",
+    image: "images/management-img.webp",
     quote:
       "Teaching children how to think critically—rather than merely what to think—is central to our approach, combining knowledge, imagination, and innovation while keeping human values at the core of everything we do.",
   },
@@ -63,14 +63,14 @@ export const SCHOOL_IMAGES = {
   astronomyModel:
     "images/academic-img2.webp",
   graduation:
-    "https://jsinternationalschool.in/wp-content/uploads/2024/04/434965541_7769707359708999_1594740204372694000_n-1024x1024.jpg",
+    "images/js_school12.JPG",
   studentsBanner: "/images/students-img.png",
   parentPage: "/images/parent-page-img.png",
   teamBanner: "/images/message_team.png",
   unsplashClassroom:
     "https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=1200&q=85",
   unsplashLearning:
-    "https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=1200&q=85",
+    "images/js_school12.JPG",
   unsplashStudents:
     "https://images.unsplash.com/photo-1529390079861-591de354faf5?auto=format&fit=crop&w=1200&q=85",
 };

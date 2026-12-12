@@ -88,7 +88,7 @@ export default function EducationAtJSI() {
        {/* Top Breadcrumb Banner (Left Heading + Right Translucent Pill Trail) */}
 <section className="relative font-['Plus_Jakarta_Sans'] min-h-[195px] w-full overflow-hidden border-b border-emerald-950/20 bg-emerald-950 sm:min-h-[215px]">
   <img
-    src="https://images.unsplash.com/photo-1529390079861-591de354faf5?auto=format&fit=crop&w=1600&q=80"
+    src="mages/js_school13.JPG"
     alt="Vision and Mission at J.S. International School"
     className="absolute inset-0 h-full w-full object-cover object-center opacity-50"
   />
